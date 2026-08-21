@@ -1,0 +1,15 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 40px clamp(24px, 6vw, 120px);
+  border-top: 1px solid #c4c4c4;
+  font-family: var(--font-instrument-sans), sans-serif;
+  font-weight: 700;
+  font-size: clamp(16px, 2vw, 24px);
+  line-height: 1.75;
+  color: #000000;
+}

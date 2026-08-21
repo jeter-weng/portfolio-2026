@@ -1,0 +1,58 @@
+.frame {
+  --rotate: 0deg;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  box-shadow:
+    4px 4px 8px 0 rgba(0, 0, 0, 0.04),
+    0.4px 0.4px 8px 1.6px rgba(0, 0, 0, 0.04);
+  transform: rotate(var(--rotate));
+}
+
+.lg {
+  width: 281px;
+  padding: 12px 12px 16px;
+  gap: 6px;
+}
+
+.md {
+  width: 211px;
+  padding: 9px 9px 12px;
+  gap: 4px;
+}
+
+.photo {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.lg .photo {
+  aspect-ratio: 257.712 / 300.387;
+}
+
+.md .photo {
+  aspect-ratio: 193.284 / 225.29;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.caption {
+  font-family: var(--font-caveat), cursive;
+  color: #707070;
+  line-height: 1.5;
+}
+
+.lg .caption {
+  font-size: 18px;
+}
+
+.md .caption {
+  font-size: 16px;
+}

@@ -1,0 +1,202 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  font-family: var(--font-instrument-sans), sans-serif;
+  color: #000000;
+}
+
+.backLink {
+  align-self: center;
+  width: min(1400px, 100%);
+  padding: 0 clamp(24px, 6vw, 120px);
+  font-weight: 700;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.75;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(80px, 10vw, 200px);
+  width: min(1400px, 100%);
+  padding: 0 clamp(24px, 6vw, 120px) 120px;
+}
+
+.section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 48px;
+  width: 100%;
+}
+
+.textColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.sectionHeading {
+  font-weight: 600;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.75;
+}
+
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #c4c4c4;
+  margin: 0;
+}
+
+.lede,
+.subheading {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.75;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.numberedList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  list-style: decimal;
+  padding-left: 36px;
+}
+
+.asideColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  flex-shrink: 0;
+}
+
+.actionLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.actionLink {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.75;
+  color: #000000;
+}
+
+.photoStack {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  flex-shrink: 0;
+}
+
+.stackBack,
+.stackFront {
+  position: absolute;
+}
+
+.recommendationList {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  list-style: none;
+}
+
+.recommendation {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+  border-left: 1px solid #c4c4c4;
+}
+
+.recommendationTitle {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.recommendationQuote {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #707070;
+}
+
+.recommendationAuthor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #000000;
+}
+
+.recommendationName {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .section {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .textColumn {
+    max-width: 100%;
+  }
+
+  .asideColumn {
+    align-items: center;
+    width: 100%;
+  }
+
+  .actionLinks {
+    align-items: center;
+  }
+
+  .recommendationList {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .recommendation {
+    border-left: none;
+    border-top: 1px solid #c4c4c4;
+    padding: 24px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .photoStack {
+    zoom: 0.75;
+  }
+}
